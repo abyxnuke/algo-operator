@@ -1,8 +1,12 @@
 {
   "name": "algo-operator",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "ALGO OPERATOR autonomous market research and backtesting terminal",
-  "scripts": {"start": "node server.js"},
-  "engines": {"node": ">=20"}
+  "description": "ALGO OPERATOR deterministic quantitative market research and backtesting terminal (no paid AI dependencies)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
 }
