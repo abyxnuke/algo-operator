@@ -1,0 +1,8 @@
+{
+  "name": "algo-operator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ALGO OPERATOR autonomous market research and backtesting terminal",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"}
+}
